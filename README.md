@@ -140,4 +140,5 @@ npm run preview -- --port 3000
 ---
 
 ## ✦ License
-Crafted with passion for Daksh Goswami. All rights reserved.
+Crafted with passion for Daksh Goswami. All rights reserved only for the author.
+
