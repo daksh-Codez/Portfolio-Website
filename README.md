@@ -1,4 +1,4 @@
-# A Personalized Portfolio Website
+# A Personalized Portfolio Website - DakshCodez
 
 ## ✦ Art Direction & Design Philosophy
 
@@ -43,7 +43,7 @@ A dedicated, private Content Management System accessible at:
 
 ---
 
-## ✦ Supabase Backend Configuration Guide
+## ✦ Supabase Backend Configuration Guide!
 
 The portfolio uses **Supabase** for Authentication, PostgreSQL Database, Storage, and Row Level Security (RLS).
 
